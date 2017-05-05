@@ -16,10 +16,10 @@ There are 3 time periods in the game.
 
 ### Gameplay
 
-See [Gameplay Wiki](https://github.com/SkyELITE21/baybay_dsi/wiki/Gameplay.md)
+See [Gameplay Wiki](https://github.com/SkyELITE21/baybay_dsi/wiki/Gameplay)
 
 ### Security
-
+**_Important Note! Please Read!_**
 The game have it's own security against cheating. A modification of the application package of the game will be detected and will prevent the game to be launched.
 All violators will not be jailed but have their accounts banned and have their local progress deleted!
 
